@@ -4,7 +4,7 @@
   Plugin Name: MarcTV Reply Focus Fix
   Plugin URI: http://marc.tv/blog/marctv-wordpress-plugins/
   Description: Lost focus? You need a fix!
-  Version: 1.4
+  Version: 1.4.1
   Tested up to: 7.0
   Author: Marc Tönsing
   Author URI: https://marc.tv
@@ -23,7 +23,7 @@
 
  */
 
-define( 'MARCTV_REPLY_FOCUS_VERSION', '1.4' );
+define( 'MARCTV_REPLY_FOCUS_VERSION', '1.4.1' );
 
 function marctv_reply_focus_should_enqueue() {
     return is_singular() && comments_open() && get_option( 'thread_comments' );
