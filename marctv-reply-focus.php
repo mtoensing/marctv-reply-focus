@@ -5,6 +5,7 @@
   Plugin URI: http://marc.tv/blog/marctv-wordpress-plugins/
   Description: Lost focus? You need a fix!
   Version: 1.4
+  Tested up to: 7.0
   Author: Marc Tönsing
   Author URI: https://marc.tv
   GitHub Plugin URI: mtoensing/marctv-reply-focus
