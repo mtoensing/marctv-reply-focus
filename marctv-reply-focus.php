@@ -3,7 +3,7 @@
  * Plugin Name: MarcTV Reply Focus Fix
  * Plugin URI: https://marc.tv/blog/marctv-wordpress-plugins/
  * Description: Focuses the comment field when replying, while preserving WordPress comment handling.
- * Version: 1.5.0
+ * Version: 1.5.1
  * Requires at least: 5.0
  * Author: Marc Tönsing
  * Author URI: https://marc.tv
@@ -30,7 +30,7 @@ function marctv_reply_focus_enqueue_script() {
 		'marctv-reply-focus',
 		plugins_url( 'comment-reply-fix.js', __FILE__ ),
 		array( 'comment-reply' ),
-		'1.5.0',
+		'1.5.1',
 		true
 	);
 }
